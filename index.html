@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的高级个人主页</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="logo">Portfolio</div>
+        <div class="nav-menu">
+            <a href="#home">首页</a>
+            <a href="#about">关于我</a>
+            <a href="#skills">技能</a>
+            <a href="#projects">项目</a>
+            <a href="#contact">联系</a>
+            <button id="themeBtn">🌙</button>
+        </div>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- 首页横幅 -->
+    <section class="hero" id="home">
+        <canvas id="particles"></canvas>
+        <div class="hero-content">
+            <h1 class="animate-text">你好，我是张昌博</h1>
+            <p>前端开发 | 编程爱好者 | 持续学习</p>
+            <a href="#about" class="btn">开始探索</a>
+        </div>
+    </section>
+
+    <!-- 关于我 -->
+    <section id="about" class="section fade-in">
+        <h2 class="section-title">关于我</h2>
+        <div class="about-wrap">
+            <div class="about-img">
+                <img src="https://picsum.photos/id/1005/400/400" alt="头像">
+            </div>
+            <div class="about-text">
+                <p>我是一名热爱编程的学习者，专注于前端网页开发，熟悉HTML、CSS、JavaScript，喜欢制作交互丰富、美观现代的网站。不断探索新技术，追求简洁优雅的代码与设计。</p>
+                <br>
+                <p>爱好：编程、摄影、阅读、运动</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 技能 -->
+    <section id="skills" class="section fade-in">
+        <h2 class="section-title">我的技能</h2>
+        <div class="skill-container">
+            <div class="skill-item">
+                <div class="skill-name">HTML</div>
+                <div class="skill-bar">
+                    <div class="skill-progress" data-val="90"></div>
+                </div>
+            </div>
+            <div class="skill-item">
+                <div class="skill-name">CSS</div>
+                <div class="skill-bar">
+                    <div class="skill-progress" data-val="85"></div>
+                </div>
+            </div>
+            <div class="skill-item">
+                <div class="skill-name">JavaScript</div>
+                <div class="skill-bar">
+                    <div class="skill-progress" data-val="75"></div>
+                </div>
+            </div>
+            <div class="skill-item">
+                <div class="skill-name">Vue</div>
+                <div class="skill-bar">
+                    <div class="skill-progress" data-val="65"></div>
+                </div>
+            </div>
+            <div class="skill-item">
+                <div class="skill-name">Python</div>
+                <div class="skill-bar">
+                    <div class="skill-progress" data-val="60"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 项目 -->
+    <section id="projects" class="section fade-in">
+        <h2 class="section-title">我的项目</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <img src="https://picsum.photos/id/0/600/300" alt="项目">
+                <div class="project-mask">
+                    <h3>个人作品集网站</h3>
+                    <p>HTML+CSS+JS 响应式高级主页</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="https://picsum.photos/id/180/600/300" alt="项目">
+                <div class="project-mask">
+                    <h3>JS在线计算器</h3>
+                    <p>带主题切换的网页计算器</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="https://picsum.photos/id/160/600/300" alt="项目">
+                <div class="project-mask">
+                    <h3>待办Todo清单</h3>
+                    <p>本地存储，增加删除标记</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系 -->
+    <section id="contact" class="section fade-in">
+        <h2 class="section-title">联系我</h2>
+        <form class="contact-form" id="form">
+            <input type="text" id="name" placeholder="你的名字" required>
+            <input type="email" id="email" placeholder="你的邮箱" required>
+            <textarea id="msg" rows="5" placeholder="留言内容" required></textarea>
+            <button type="submit">发送留言</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 个人作品集 | All Rights Reserved</p>
+    </footer>
+
+    <!-- 回到顶部 -->
+    <button id="backTop">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
